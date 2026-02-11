@@ -1,0 +1,24 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Is anyone there?", "Good day"],
+      "responses": ["Hello!", "Hi there, how can I help?", "Good to see you again."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "Nice chatting to you, bye"],
+      "responses": ["See you!", "Have a nice day", "Bye! Come back again soon."]
+    },
+    {
+      "tag": "services",
+      "patterns": ["What can you do?", "What services do you offer?", "How can you help?"],
+      "responses": ["I can help you with AI development, Data Science, and Automation.", "I specialize in Python and Machine Learning."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful"],
+      "responses": ["Happy to help!", "Any time!", "My pleasure."]
+    }
+  ]
+}
